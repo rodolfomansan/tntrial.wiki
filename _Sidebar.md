@@ -1,3 +1,4 @@
+![](http://www.underconsideration.com/brandnew/archives/dell_2016_logo.png)
 * [Lorem ipsum](http://github.com)
   * [Dolor sit](http://github.com)
     * [Lorem ipsum](http://github.com)
